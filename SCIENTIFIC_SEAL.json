@@ -1,0 +1,8 @@
+{
+  "PROTOCOL.md": "8b65f811ee4a34fad4b3f7d18dd77739a191e3082c554fbfd1e7e9d5d83770bb",
+  "run_study.py": "71f9d33afe9ce49a7917f3e43500b0c4a5a6b48af529fc027c6c26a9de80a7a8",
+  "check_study.py": "e5c66469a88c79506ad08617a3c9ae551fa8306cabcc9a3d1a3f21d2115179a1",
+  "requirements.txt": "385eee778ef2e5f020a0381d6e1de990d9dd2850d044acbcb222538027c5bd58",
+  "results/semantic-census.json": "1d6233a31fa1e2702a4e2542c1d121daef5584e04045ede0e1f0a2ab7f366fd0",
+  "results/ciphertext-witness.json": "2056fd4d5dc92ee9d4984ed27afff7fe70ea78f7433226379071bc347b159c69"
+}
