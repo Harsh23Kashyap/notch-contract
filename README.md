@@ -1,5 +1,7 @@
 # Notch Contract
 
+[Study website](https://harsh23kashyap.github.io/notch-contract/)
+
 An independent diagnostic of Equation8 in **mmFHE: mmWave Sensing with End-to-End Fully Homomorphic Encryption** (Ahmed, Gao, Armouti and Nandakumar; arXiv2603.22437v2). Full paper and appendices read; equation visually verified on PDF page6.
 
 The printed zero interval `[floor(D/2),ceil(D/2))` is empty for even D. This repository tests that expression against an explicit one-DC-bin contract. It does not establish an author-code defect: the author project's Code link was disabled when checked. It does not reproduce the full sensing system.
